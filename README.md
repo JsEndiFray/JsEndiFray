@@ -138,36 +138,14 @@ graph LR
 
 <div align="center">
 
-  <!-- GitHub Stats Cards -->
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=JsEndiFray&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JsEndiFray&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&exclude_repo=github-readme-stats"/>
-
   <!-- Streak Stats -->
-  <br>
   <img src="https://github-readme-streak-stats.herokuapp.com?user=JsEndiFray&theme=tokyonight&hide_border=true&background=0D1117" />
-
-  <!-- Activity Graph -->
-<br><br>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JsEndiFray&bg_color=0D1117&color=45B7D1&line=4ECDC4&point=FF6B6B&area=true&hide_border=true" />
-
-  <!-- GitHub Profile Summary Cards -->
-<br><br>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JsEndiFray&theme=tokyonight" />
 
 </div>
 
 ---
 
-## 🏆 Achievements & Skills
-
-<div align="center">
-
-<!-- Achievements -->
-<img src="https://github-profile-trophy.vercel.app/?username=JsEndiFray&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" />
-
-</div>
-
-### 💪 Core Competencies
+## 💪 Core Competencies
 
 <table>
 <tr>
